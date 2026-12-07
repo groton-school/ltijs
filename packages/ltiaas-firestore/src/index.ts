@@ -1,1 +1,1 @@
-export * from './FirestoreLTIaaSManager.js';
+export * from './FirestoreLTIaaS.js';
