@@ -184,8 +184,8 @@ catalogs:
       version: 7.0.2
   prod:
     '@battis/lazy-firestore':
-      specifier: ^1.3.1
-      version: 1.3.1
+      specifier: ^1.3.2
+      version: 1.3.2
     '@google-cloud/firestore':
       specifier: ^9.4.1
       version: 9.4.1
@@ -217,7 +217,7 @@ importers:
     dependencies:
       '@battis/lazy-firestore':
         specifier: catalog:prod
-        version: 1.3.1(@google-cloud/firestore@9.4.1(supports-color@7.2.0))
+        version: 1.3.2(@google-cloud/firestore@9.4.1(supports-color@7.2.0))
       '@google-cloud/firestore':
         specifier: catalog:prod
         version: 9.4.1(supports-color@7.2.0)
@@ -301,7 +301,7 @@ importers:
     dependencies:
       '@battis/lazy-firestore':
         specifier: catalog:prod
-        version: 1.3.1(@google-cloud/firestore@9.4.1(supports-color@7.2.0))
+        version: 1.3.2(@google-cloud/firestore@9.4.1(supports-color@7.2.0))
       '@google-cloud/firestore':
         specifier: catalog:prod
         version: 9.4.1(supports-color@7.2.0)
@@ -397,8 +397,8 @@ packages:
   '@battis/import-package-json@0.1.13':
     resolution: {integrity: sha512-CK0GSBPVOFIBdgyNzYhnjXcrBTSJnXP/hMeVlpTR8Jo51FC1gg9QCQJceRNc8S0qzNavg+LzxGd6mOjqraU/xQ==}
 
-  '@battis/lazy-firestore@1.3.1':
-    resolution: {integrity: sha512-eNJyrwgwCOcyG0H+n9FrSdRcjz4kqM+qvNTxStvzPvfwnLD1OjnsRid8cUuOCuc2wV716Ng16CBiP9+VnQpusQ==}
+  '@battis/lazy-firestore@1.3.2':
+    resolution: {integrity: sha512-1ZkU9xOJ9bYgtT5v0EtY/gAbi2qaXlw/MsePzm+bHbT4hQ+sbna2lhur0XSXLvcfzszJxEF0KI0cm30yiYIO4g==}
     peerDependencies:
       '@google-cloud/firestore': 9.x
 
@@ -5010,7 +5010,7 @@ snapshots:
       package-json-type: 1.1.2
       semver: 7.8.6
 
-  '@battis/lazy-firestore@1.3.1(@google-cloud/firestore@9.4.1(supports-color@7.2.0))':
+  '@battis/lazy-firestore@1.3.2(@google-cloud/firestore@9.4.1(supports-color@7.2.0))':
     dependencies:
       '@battis/descriptive-types': 0.3.2
       '@battis/typescript-tricks': 0.8.8
