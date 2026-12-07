@@ -1,11 +1,12 @@
-import type { DatabaseManager, IdToken } from 'ltijs';
+import { IdToken } from 'ltijs';
 
-export class LTIaaSToken {
+export class Nonce {
   public readonly expiresAt: Date;
 
   public constructor(
-    /** database ID of {@link IdToken} in {@link DatabaseManager} */
-    public readonly idTokenId: string,
+    /** {@link IdToken}.id */
+    public readonly idToken: IdToken['id'],
+
     /** redirect URL within app */
     public readonly redirectTo: string
   ) {
