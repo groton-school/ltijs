@@ -1,6 +1,6 @@
 {
   "name": "@groton/ltijs-ltiaas",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "keywords": [
     "ltijs",
     "lti",
@@ -20,7 +20,7 @@
   "type": "module",
   "exports": {
     ".": {
-  "types": "./dist/index.d.ts",
+      "types": "./dist/index.d.ts",
       "default": "./dist/index.js"
     },
     "./package.json": "./package.json"
