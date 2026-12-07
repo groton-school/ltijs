@@ -6,7 +6,6 @@ publicHoistPattern:
   - monorepo-package-paths
   - npm-run-all
   - '*prettier*'
-  - '@commitlint/*'
   - commit-and-tag-version
   - '*eslint*'
 packages:
