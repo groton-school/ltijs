@@ -45,6 +45,8 @@ export class FirestoreDatabaseManager implements DatabaseManager {
     this.platforms = new Collection<PlatformRecord>({
       db,
       path: path.join(/*turbopackIgnore: true*/ basePath, platformsPath)
+      // TODO encrypt at least keys.private
+      // Issue URL: https://github.com/groton-school/Auth-Lab/issues/2
     });
     this.accessTokens = new Collection<AccessTokenWrapper>({
       db,
