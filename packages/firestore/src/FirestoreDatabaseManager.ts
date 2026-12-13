@@ -51,7 +51,7 @@ export class FirestoreDatabaseManager implements DatabaseManager {
     this.accessTokens = new Collection<AccessTokenWrapper>({
       db,
       path: path.join(/*turbopackIgnore: true*/ basePath, accessTokensPath),
-      converter: { expiresAt: DateConverter }
+      converter: [['expiresAt', DateConverter]]
     });
     this.idTokens = new Collection<IdTokenRecord>({
       db,

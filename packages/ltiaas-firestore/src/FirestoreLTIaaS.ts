@@ -36,7 +36,7 @@ export class FirestoreLTIaaS extends Collection<Nonce> implements LTIaaS {
     super({
       path: collectionPath,
       ...options,
-      converter: { expiresAt: DateConverter }
+      converter: [['expiresAt', DateConverter]]
     });
     this.databaseManager = databaseManager;
     this.redirectUrl = redirectUrl;
