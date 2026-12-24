@@ -43,6 +43,6 @@
     "typescript": "catalog:dev"
   },
   "peerDependencies": {
-    "ltijs": "catalog:prod"
+    "ltijs": "catalog:peers"
   }
 }

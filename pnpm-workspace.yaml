@@ -15,13 +15,15 @@ minimumReleaseAgeExclude:
   - '@groton/*'
 catalogs:
   prod:
-    '@battis/lazy-firestore': ^1.4.0
+    '@battis/lazy-firestore': ^1.6.0
     '@google-cloud/firestore': ^9.4.1
-    ltijs: ^7.0.7
   dev:
+    '@battis/eslint': ^3.0.10
     '@battis/workspace': ^0.0.12
     '@tsconfig/node-lts': ^24.0.1
     '@types/node': ^24.19.5
     del-cli: ^8.0.1
     npm-run-all: ^4.1.5
-    typescript: ^7.0.2
+    typescript: ^6.0.3
+  peers:
+    ltijs: 7.x
