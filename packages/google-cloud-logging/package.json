@@ -30,7 +30,7 @@
     "release": "commit-and-tag-version --noBumpWhenEmptyChanges"
   },
   "dependencies": {
-    "@google-cloud/logging": "^12.4.0"
+    "@google-cloud/logging": "^12.4.1"
   },
   "devDependencies": {
     "@battis/workspace": "catalog:dev",
